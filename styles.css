@@ -1,0 +1,72 @@
+@font-face {
+  font-family: 'Macintosh';
+  src: url('Macintosh Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Macintosh', sans-serif;
+  color: white;
+  background-color: #121212;
+  margin: 0;
+}
+
+.title{
+  position: absolute;
+  left: 50px;
+  top: 100px;
+  font-size: 40px;
+}
+
+.MacintoshPNG{
+  width: 500px;
+  left: 400px;
+  top: 25px;
+  position: absolute;
+  height: auto;
+}
+
+.titledescription{
+  position: absolute;
+  left: 50px;
+  top: 95px;
+  font-size: 15px;
+}
+
+.madebydescription{
+  position: absolute;
+  right: 50px;
+  top: 95px;
+  font-size: 15px;
+}
+
+.description{
+  position: absolute;
+  left: 50px;
+  top: 295px;
+  width: 300px;
+  font-weight: 260;
+  font-size: 15px;
+}
+
+.Timeline{
+  position: absolute;
+  left: 50px;
+  top: 600px;
+  font-size:40px;
+}
+
+.Timeline{
+  position: absolute;
+  left: 50px;
+  top: 650px;
+  font-size:40px;
+}
+
+.CompactMac{
+  position: absolute;
+  left: 50px;
+  top: 640px;
+  font-size: 15px;
+}
